@@ -1,2 +1,3 @@
+## Blog Posts
 
-Hello and welcome to the Rate My Landlord Wiki, here we post regualar progress updates!
+1. [Blog Post #1 - 11/22/2021](https://github.com/Hayden-Stegman/Rate-My-Landlord/wiki/Development-Blog-%231)
