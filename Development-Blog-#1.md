@@ -1,5 +1,5 @@
 # Development Blog #1
-### Hayden Stegman - 11/22/2021
+Hayden Stegman - 11/22/2021
 
 Rate My Landlord is off to a great start and early development is looking promising. I mainly focus on the front-end development in React Native and Jacob is putting together the early back end in Flask. This is a dynamic that is working really well as Jacob has a lot of experience in Flask and I have a lot of experience in front-end/UI development. Even though I have never used React Native, the internet has proven to have ample documentation and tutorials that have made the process of researching, learning, and implementing features into the prototype far from difficult. Overall, we are excited to be through most of the prep work and getting into the real development where the fruits of our work are really starting to show. Exciting times ahead. 
 
