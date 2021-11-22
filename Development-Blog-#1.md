@@ -9,5 +9,3 @@ Now as early app development has begun I have started looking to our 'competitor
 
 Exciting times ahead.
 
-- Hayden
-
