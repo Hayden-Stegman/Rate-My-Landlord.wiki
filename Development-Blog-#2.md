@@ -5,5 +5,3 @@ As the set-up and first sprint cycle have come to a conclusion our team has now 
 Connecting the front-end and back-end is proving to be more of a challenge than we previously thought. Originally we thought we might need to implement a new library called React-Redux. This would have required massive re-writes and all-in-all been a huge setback for the team as we push towards Prototype 1. We have determined that this library will not help us ultimately achieve our goal and have opted to instead go straight to using a library called Axios which will allow us to make API calls to the back end to retrieve our data.
 
 Minor setbacks due to a lack of research, but the challenges were overcome.
-
--Hayden
